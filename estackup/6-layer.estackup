@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.7.0">
+<layerstackup name="JLC06161H-3313" type="Standard Stackup" version="V2" symetrical="yes" display_unit="mic" roughness_model="0" surface_roughness="0.001mm" surface_huray_noduleradius="0.0005mm" surface_huray_surfaceratio="1" allow_instack_material_edit="yes" core_color="#FF626262" prepreg_color="#FFB1B1B1" dielectric_color="#FF9E9E9E">
+ <layerdef type="Signal" id="{6a3ec69f-8140-5c3c-8012-c2317ef2bf72}" layer="1" name="Top" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.035mm" weight="1oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <layerdef type="Prepreg" id="{3f44c761-9eb5-5a4c-9bfe-a3a515bf0659}" layer="3" name="Dielectric-3" locally_modified_material="yes">
+ <material name="User Defined" glass_style="" thickness="0.0994mm" resin="50%" dielectric_constant_1g="4.1" dissipation_factor_1g="0.02" glass_transition_temperature="125degC" source="User"/>
+</layerdef>
+ <layerdef type="Signal" id="{41bee65f-e508-5e6a-8629-5320fadf9ad4}" layer="2" name="Route2" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.0152mm" weight="1/2oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <layerdef type="Core" id="{587df485-f5fd-5c33-95e4-ae0f17fa1909}" layer="1" name="Dielectric-1" locally_modified_material="yes">
+ <material name="User Defined" construction="" thickness="0.55mm" resin="50%" dielectric_constant_1g="4.5" dissipation_factor_1g="0.02" glass_transition_temperature="125degC" source="User"/>
+</layerdef>
+ <layerdef type="Signal" id="{29627aae-9fb4-5f94-a1f3-3f7342606c46}" layer="3" name="Route3" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.0152mm" weight="1/2oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <layerdef type="Prepreg" id="{c05cf020-d17f-54b3-a21c-a012772dc79e}" layer="4" name="Dielectric-4" locally_modified_material="yes">
+ <material name="User Defined" glass_style="" thickness="0.1088mm" resin="50%" dielectric_constant_1g="4.16" dissipation_factor_1g="0.02" glass_transition_temperature="125degC" source="User"/>
+</layerdef>
+ <layerdef type="Signal" id="{3d76f7b4-404d-5763-a6de-9f66e3520bc7}" layer="302" name="Route62" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.0152mm" weight="1/2oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <layerdef type="Core" id="{01672965-055e-5155-a588-1af23649bbd5}" layer="2" name="Dielectric-2" locally_modified_material="yes">
+ <material name="User Defined" construction="" thickness="0.55mm" resin="50%" dielectric_constant_1g="4.5" dissipation_factor_1g="0.02" glass_transition_temperature="125degC" source="User"/>
+</layerdef>
+ <layerdef type="Signal" id="{47336582-2798-5c41-903d-0ec978bb7710}" layer="303" name="Route63" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.0152mm" weight="1/2oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <layerdef type="Prepreg" id="{c674acd2-13a4-5cd5-8b06-b9adf6dfafb7}" layer="5" name="Dielectric-5" locally_modified_material="yes">
+ <material name="User Defined" glass_style="" thickness="0.0994mm" resin="50%" dielectric_constant_1g="4.1" dissipation_factor_1g="0.02" glass_transition_temperature="125degC" source="User"/>
+</layerdef>
+ <layerdef type="Signal" id="{3c794083-f7db-591f-9cdf-d46672108f35}" layer="304" name="Bottom" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.035mm" weight="1oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <viadef name="Thru 1:64" startlayer="1" stoplayer="304" complement="no"/>
+ </layerstackup>
+ </eagle>
