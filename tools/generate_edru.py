@@ -374,8 +374,8 @@ def main() -> None:
         texts = [edru(s, v) for v in VARIANTS] + [estackup(s)]
         check(s, texts)
         for v, text in zip(VARIANTS, texts):
-            (root / "design rules" / f"jlcpcb-{s.layers}layers-{v.name}.edru").write_text(text, encoding="utf-8", newline="\n")
-        (root / "estackup" / f"{s.layers}-layer.estackup").write_text(texts[-1], encoding="utf-8", newline="\n")
+            (root / "design rules" / f"jlcpcb-{s.layers}layers-{v.name}.edru").write_text(text, encoding="utf-8", newline="\r\n")
+        (root / "estackup" / f"{s.layers}-layer.estackup").write_text(texts[-1], encoding="utf-8", newline="\r\n")
         print(f"{s.code}: total {total_thickness(s):.4f} mm")
 
 
